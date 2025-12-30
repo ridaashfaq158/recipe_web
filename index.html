@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mediterranean Roasted Vegetable & Quinoa Bowl</title>
+    <meta name="description"
+        content="A delicious, nutritious vegetarian recipe featuring roasted seasonal vegetables, fluffy quinoa, and a zesty lemon-tahini dressing.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="recipe-header">
+        <div class="container">
+            <span class="category">Vegetarian &bull; Gluten-Free &bull; Vegan</span>
+            <h1>Mediterranean Roasted Vegetable & Quinoa Bowl</h1>
+            <p class="intro">A vibrant, heart-healthy bowl packed with caramelized seasonal veggies, protein-rich
+                quinoa, and drizzled with a creamy lemon-tahini dressing. Perfect for a cozy family dinner or meal prep.
+            </p>
+
+            <div class="recipe-meta">
+                <div class="meta-item">
+                    <i class="fa-regular fa-clock"></i>
+                    <span><strong>Prep:</strong> 20 mins</span>
+                </div>
+                <div class="meta-item">
+                    <i class="fa-solid fa-fire-burner"></i>
+                    <span><strong>Cook:</strong> 30 mins</span>
+                </div>
+                <div class="meta-item">
+                    <i class="fa-solid fa-utensils"></i>
+                    <span><strong>Servings:</strong> <span id="serving-display">2</span> bowls</span>
+                </div>
+                <div class="meta-item">
+                    <i class="fa-solid fa-seedling"></i>
+                    <span>380 kcal</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container main-content">
+
+        <div class="recipe-grid">
+            <!-- Left Column: Ingredients -->
+            <section class="ingredients-section">
+                <h2>Ingredients</h2>
+                <div class="servings-control">
+                    <label for="servings-input">Adjust Servings:</label>
+                    <div class="stepper">
+                        <button id="decrease-servings" aria-label="Decrease servings">-</button>
+                        <input type="number" id="servings-input" value="2" min="1" max="10" readonly>
+                        <button id="increase-servings" aria-label="Increase servings">+</button>
+                    </div>
+                </div>
+
+                <h3>The Base</h3>
+                <ul class="ingredient-list">
+                    <li>
+                        <label class="checkbox-container">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span class="text"><span class="amount" data-base="0.5">0.5</span> cup <span
+                                    class="name">Quinoa, uncooked</span> (rinsed)</span>
+                        </label>
+                    </li>
+                    <li>
+                        <label class="checkbox-container">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span class="text"><span class="amount" data-base="1">1</span> cup <span
+                                    class="name">Vegetable broth</span> (or water)</span>
+                        </label>
+                    </li>
+                </ul>
+
+                <h3>Roasted Vegetables</h3>
+                <ul class="ingredient-list">
+                    <li>
+                        <label class="checkbox-container">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span class="text"><span class="amount" data-base="1">1</span> medium <span
+                                    class="name">Sweet potato</span>, cubed</span>
+                        </label>
+                    </li>
+                    <li>
+                        <label class="checkbox-container">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span class="text"><span class="amount" data-base="1">1</span> cup <span class="name">Bell
+                                    peppers</span>, chopped</span>
+                        </label>
+                    </li>
+                    <li>
+                        <label class="checkbox-container">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span class="text"><span class="amount" data-base="1">1</span> medium <span class="name">Red
+                                    onion</span>, wedges</span>
+                        </label>
+                    </li>
+                    <li>
+                        <label class="checkbox-container">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span class="text"><span class="amount" data-base="1">1</span> cup <span
+                                    class="name">Zucchini</span>, sliced rounds</span>
+                        </label>
+                    </li>
+                    <li>
+                        <label class="checkbox-container">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span class="text"><span class="amount" data-base="2">2</span> tbsp <span class="name">Olive
+                                    oil</span></span>
+                        </label>
+                    </li>
+                    <li>
+                        <label class="checkbox-container">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span class="text"><span class="amount" data-base="1">1</span> tsp <span class="name">Dried
+                                    oregano</span></span>
+                        </label>
+                    </li>
+                </ul>
+
+                <h3>Lemon-Tahini Dressing</h3>
+                <ul class="ingredient-list">
+                    <li>
+                        <label class="checkbox-container">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span class="text"><span class="amount" data-base="2">2</span> tbsp <span
+                                    class="name">Tahini</span></span>
+                        </label>
+                    </li>
+                    <li>
+                        <label class="checkbox-container">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span class="text"><span class="amount" data-base="1">1</span> tbsp <span class="name">Lemon
+                                    juice</span></span>
+                        </label>
+                    </li>
+                    <li>
+                        <label class="checkbox-container">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span class="text"><span class="amount" data-base="1">1</span> tbsp <span class="name">Maple
+                                    syrup</span></span>
+                        </label>
+                    </li>
+                    <li>
+                        <label class="checkbox-container">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span class="text"><span class="amount" data-base="1">1</span> tbsp <span
+                                    class="name">Water</span> (to thin)</span>
+                        </label>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- Right Column: Instructions & Tips -->
+            <div class="right-column">
+                <section class="health-benefits">
+                    <h3><i class="fa-solid fa-heart-pulse"></i> Why It's Good For You</h3>
+                    <p>This bowl is a fiber powerhouse! <strong>Quinoa</strong> is a complete protein containing all
+                        nine essential amino acids. <strong>Sweet potatoes</strong> are rich in beta-carotene, promoting
+                        eye health and immunity.</p>
+                </section>
+
+                <section class="instructions-section">
+                    <h2>Instructions</h2>
+                    <ol class="instruction-list">
+                        <li>
+                            <div class="step-header">Prep the Oven</div>
+                            <p>Preheat your oven to <strong>400°F (200°C)</strong>. Line a large baking sheet with
+                                parchment paper for easy cleanup.</p>
+                        </li>
+                        <li>
+                            <div class="step-header">Roast Vegetables</div>
+                            <p>Toss the cubed sweet potato, bell peppers, onion, and zucchini with olive oil, oregano,
+                                salt, and pepper. Spread evenly on the baking sheet. Roast for <strong>25-30
+                                    minutes</strong>, tossing halfway through, until tender and caramelized.</p>
+                        </li>
+                        <li>
+                            <div class="step-header">Cook Quinoa</div>
+                            <p>While veggies roast, rinse the quinoa thoroughly. In a small pot, combine quinoa and
+                                vegetable broth. Bring to a boil, then cover, reduce heat to low, and simmer for
+                                <strong>15 minutes</strong>. Remove from heat and let sit covered for 5 minutes. Fluff
+                                with a fork.</p>
+                        </li>
+                        <li>
+                            <div class="step-header">Make Dressing</div>
+                            <p>In a small jar or bowl, whisk together tahini, lemon juice, maple syrup, and warm water
+                                until smooth and creamy. Add more water if dressing is too thick.</p>
+                        </li>
+                        <li>
+                            <div class="step-header">Assemble</div>
+                            <p>Divide the fluffy quinoa into bowls. Top with the warm roasted vegetables. Drizzle
+                                generously with the lemon-tahini dressing. Garnish with fresh parsley or toasted seeds.
+                            </p>
+                        </li>
+                    </ol>
+                </section>
+
+                <section class="plating-tips">
+                    <h3>Chef's Plating Tips</h3>
+                    <ul>
+                        <li>Use a wide, shallow bowl to show off the colorful ingredients.</li>
+                        <li>Arrange ingredients in sections rather than mixing them all up immediately for a
+                            restaurant-style presentation.</li>
+                        <li>Top with a sprinkle of feta cheese (if not vegan) or toasted pine nuts for extra crunch.
+                        </li>
+                    </ul>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2025 Family Kitchen. All rights reserved.</p>
+            <button onclick="window.print()" class="print-btn"><i class="fa-solid fa-print"></i> Print Recipe</button>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
